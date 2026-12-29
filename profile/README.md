@@ -7,7 +7,7 @@
 <p align="center">A small Roblox bootstrapper for Windows, written in Rust.</p>
 
 <p align="center">
-  <a href="https://github.com/Cheesestrap/Cheesestrap/releases/latest"><b>Download</b></a>
+  <a href="https://cheesestrap.github.io"><b>Website and download</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Cheesestrap/Cheesestrap">Source</a>
   &nbsp;·&nbsp;
