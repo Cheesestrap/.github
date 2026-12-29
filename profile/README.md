@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="128" src="https://raw.githubusercontent.com/Cheesestrap/Cheesestrap/main/assets/branding/macncheese-256.png" alt="Cheesestrap logo" />
+  <img width="128" src="https://raw.githubusercontent.com/Cheesestrap/Cheesestrap/main/windows/assets/branding/macncheese-256.png" alt="Cheesestrap logo" />
 </p>
 
 <h1 align="center">Cheesestrap</h1>
